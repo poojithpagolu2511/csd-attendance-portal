@@ -450,20 +450,17 @@ SUBJECTS = {
     'CERT COURSE': ('Certification Course','M.VINUTHNA'),
   },
   3: {
-    'ML': ('Machine Learning','M.VINUTHNA'),
-    'CN': ('Computer Networks','D.SAI VENKATA GOWTHAM'),
-    'SE': ('Software Engineering','N.NAGA MANI'),
-    'CTM': ('Construction Technology & Management','B.SAI KUMAR REDDY'),
-    'OOAD': ('Object Oriented Analysis & Design','M. BHAGYA SRI'),
-    'ML LAB': ('Machine Learning Lab','M.VINUTHNA'),
-    'CN LAB': ('Computer Networks Lab','D.S.V GOWTHAM'),
-    'FULL STACK LAB': ('Full Stack Development Lab','M. BHAGYA SRI'),
-    'TINKERING LAB': ('Tinkering Lab','V.JAYA SRI'),
-    'SOFT SKILLS': ('Softskills','G.PRAVEEN'),
-    'LIB': ('Library','N.NAGA MANI'),
-    'ASSOC': ('Association','CH.SAI SIVA DURGA'),
-    'SPORTS': ('Sports','B.M.RAJA SEKHAR'),
-    'CERT COURSE': ('Certification Course','M. BHAGYA SRI'),
+    'DL': ('Deep Learning','M.BHAGYA SRI'),
+    'OS': ('Opereting Systems','DR. V. SREENIVAS'),
+    'DV': ('Data Visualization','D.SAI VENKATA GOWTHAM'),
+    'CC': ('Cloud Computing','M.VINUTHNA'),
+    'SPM': ('Software Project Management','N.NAGA MANI'),
+    'DM': ('Disaster Management','A.KRISHNA PRIYA'),
+    'DV LAB': ('Data Visualization Lab','D.S.V GOWTHAM'),
+    'DL LAB': ('Deep Learning','M. BHAGYA SRI'),
+    'SOFT SKILLS-II': ('Softskills','G.PRAVEEN'),
+    'IPR': ('TechnicalPaper Writing & IPR','N.NAGA MEENA'),
+    
   },
   4: {
     'BCT': ('Block Chain Technology','DR.C.M. SUVARNA VARMA'),
@@ -503,20 +500,20 @@ TT = {
   },
   3: {
     'A': {
-      'MON': [('CTM',1),('SE',2),('CN',3),('OOAD',4),('FULL STACK LAB',5,6,7,8)],
-      'TUE': [('TINKERING LAB',1,2),('OOAD',3),('CN',4),('CTM',5),('ASSOC',6),('ML',7),('CERT COURSE',8)],
-      'WED': [('ML',1),('CTM',2),('SE',3),('CERT COURSE',4),('CN',5),('OOAD',6),('ML',7),('LIB',8)],
-      'THU': [('SE',1),('ML',2),('OOAD',3),('CTM',4),('ML LAB',5,6,7,8)],
-      'FRI': [('CN',1),('CTM',2),('ML',3),('OOAD',4),('SOFT SKILLS',5),('SE',6),('SPORTS',7),('SPORTS',8)],
-      'SAT': [('CN LAB',1,2,3,4),('CERT COURSE',5),('OOAD',6),('CN',7),('ASSOC',8)]
+      'MON': [('DV',1),('SS-II',2),('DL',3),('OS',4),('CC',5),('SPM',6),('DM',7),('SS-II',8),],
+      'TUE': [('DM',1),('DL',2),('CC',3),('DV',4),('SPM',5),('DV',6),('OS',7)('SPM',8),],
+      'WED': [('DL',1),('DM',2),('OS',3),('OS',4),('IPR',5),('CC',6),('SPM',7),('DL',8)],
+      'THU': [('SPM',1),('CC',2),('DV',3),('DM',4),('DL LAB',5,6,7,8)],
+      'FRI': [('CC',1),('DM',2),('OS',3),('IPR',4),('DV',5),('DL',6),('SPM',7),('CC',8)],
+      'SAT': [('DV LAB',1,2,3,4),('DV',5),('DM',6),('OS',7),('DL',8)]
     },
     'B': {
-      'MON': [('CN',1),('OOAD',2),('SE',3),('CTM',4),('SOFT SKILLS',5),('ML',6),('CERT COURSE',7),('CERT COURSE',8)],
-      'TUE': [('CTM',1),('CN',2),('SE',3),('ML',4),('FULL STACK LAB',5,6,7,8)],
-      'WED': [('SE',1),('CN',2),('CTM',3),('OOAD',4),('ML',5),('ASSOC',6),('TINKERING LAB',7,8)],
+      'MON': [('CC',1),('DV',2),('SPM',3),('DM',4),('DL',5),('OS',6),('DV',7),('SPM',8)],
+      'TUE': [('DM',1),('SPM',2),('OS',3),('OS',4),('DL LAB',5,6,7,8)],
+      'WED': [('DV LAB',1,2,3,4),('DM',5),('DL',6),('OS',7,('CC',8)],
       'THU': [('CN LAB',1,2,3,4),('OOAD',5),('CN',6),('SE',7),('LIB',8)],
-      'FRI': [('ML',1),('OOAD',2),('CN',3),('CTM',4),('CERT COURSE',5),('SE',6),('ML',7),('SPORTS',8)],
-      'SAT': [('OOAD',1),('ASSOC',2),('CTM',3),('CERT COURSE',4),('ML LAB',5,6,7,8)]
+      'FRI': [('SPM',1),('DL',2),('SS-II',3),('DL',4),('DM',5),('SPM',6),('SS-II',7),('DV',8)],
+      'SAT': [('IPR',1),('DL',2),('CC',3),('OS',4),('DM',5),('DL',6),('DV',7),('SPM',8)],
     }
   },
   4: {
