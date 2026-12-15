@@ -843,7 +843,7 @@ class Handler(SimpleHTTPRequestHandler):
                 # Year 3 follows the supplied MONTHLY ATTENDANCE III-B workbook.
                 export_subjects = {
                     2: ['DMGT','UHV','IDS','ADS','JAVA','IDS LAB','JAVA LAB','PYTHON LAB','ES','ASSOC','LIB','SPORTS','CERT COURSE'],
-                    3: ['ML','CN','SE','CTM','NPTEL','SOFT SKILLS','ML LAB','CN LAB','FULL STACK LAB','TINKERING LAB','SS-I'],
+                    3: ['DL','OS','DV','CC','SPM','DM','DL LAB','DV LAB','IPR','SS-II'],
                     4: ['BCT','COI','BDA','SWM','SGT','HRM','COUNSEL LNG','NPTEL','FULL STACK LAB-II','LIB','MINI PROJECT']
                 }
                 short_subject = {
